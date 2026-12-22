@@ -24,7 +24,7 @@ Hi, I'm **Aditya Raj** — a BCA student and aspiring software developer. I enjo
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,kotlin,html,css&amp;theme=dark" alt="Python, JavaScript, Java, HTML, and CSS icons" height="48" />
+  <img src="https://skillicons.dev/icons?i=python,js,java,html,css&amp;theme=dark" alt="Python, JavaScript, Java, HTML, and CSS icons" height="48" />
 </p>
 
 Python · JavaScript · Java · HTML · CSS · PL/pgSQL
