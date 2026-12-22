@@ -25,12 +25,12 @@ I’m **Aditya Raj**, a BCA student and aspiring software developer. I enjoy bui
 
 | &nbsp; | &nbsp; |
 |:--|:--|
-| [![WattWise energy analysis artwork](./assets/project-wattwise.svg)](https://github.com/ar7aditya720-oss/Wattwise) | [![StudyPilot study planner artwork](./assets/project-studypilot.svg)](https://github.com/ar7aditya720-oss/StudyPilot) |
-| **[WattWise](https://github.com/ar7aditya720-oss/Wattwise)** · Energy-use analysis and recommendations, built with Python, FastAPI, React, and NVIDIA Nemotron. [Live demo ↗](https://wattwise-c2f3.vercel.app/) | **[StudyPilot](https://github.com/ar7aditya720-oss/StudyPilot)** · A student productivity platform for tasks, deadlines, weekly plans, and progress. [Live demo ↗](https://studypilot-nine-plum.vercel.app/) |
-| [![inkloom generative brand studio artwork](./assets/project-inkloom.svg)](https://github.com/ar7aditya720-oss/inkloom) | [![CodePilot AI editor artwork](./assets/project-codepilot.svg)](https://github.com/ar7aditya720-oss/CodePilot-AI) |
-| **[inkloom](https://github.com/ar7aditya720-oss/inkloom)** · A logo-design project exploring brand analysis, typography, symbols, and composition. [Project site ↗](https://inkloom.art) | **[CodePilot-AI](https://github.com/ar7aditya720-oss/CodePilot-AI)** · A code-editor project focused on assisted editing, review, and code complexity. |
-| [![LocalAI private workbench artwork](./assets/project-localai.svg)](https://github.com/ar7aditya720-oss/LocalAI) | [![MY-records 3D portfolio artwork](./assets/project-myrecords.svg)](https://github.com/ar7aditya720-oss/MY-records) |
-| **[LocalAI](https://github.com/ar7aditya720-oss/LocalAI)** · A local AI workbench exploring private, on-device workflows with Python, FastAPI, and Ollama. | **[MY-records](https://github.com/ar7aditya720-oss/MY-records)** · A personal portfolio experiment with an interactive 3D direction. |
+| [![LocalAI privacy-first AI workbench artwork](./assets/project-localai.svg)](https://github.com/ar7aditya720-oss/LocalAI) | [![WattWise energy analysis artwork](./assets/project-wattwise.svg)](https://github.com/ar7aditya720-oss/Wattwise) |
+| **[LocalAI](https://github.com/ar7aditya720-oss/LocalAI)** · A self-hosted Python workbench that routes tasks to local Ollama models. It includes local document retrieval, OCR, document generation, sandboxed code execution, and network auditing. | **[WattWise](https://github.com/ar7aditya720-oss/Wattwise)** · Energy-use analysis and recommendations, built with Python, FastAPI, React, and NVIDIA Nemotron. [Live demo ↗](https://wattwise-c2f3.vercel.app/) |
+| [![StudyPilot study planner artwork](./assets/project-studypilot.svg)](https://github.com/ar7aditya720-oss/StudyPilot) | [![inkloom generative brand studio artwork](./assets/project-inkloom.svg)](https://github.com/ar7aditya720-oss/inkloom) |
+| **[StudyPilot](https://github.com/ar7aditya720-oss/StudyPilot)** · A student productivity platform for tasks, deadlines, weekly plans, and progress. [Live demo ↗](https://studypilot-nine-plum.vercel.app/) | **[inkloom](https://github.com/ar7aditya720-oss/inkloom)** · A logo-design project exploring brand analysis, typography, symbols, and composition. [Project site ↗](https://inkloom.art) |
+| [![CodePilot AI editor artwork](./assets/project-codepilot.svg)](https://github.com/ar7aditya720-oss/CodePilot-AI) | &nbsp; |
+| **[CodePilot-AI](https://github.com/ar7aditya720-oss/CodePilot-AI)** · A code-editor project focused on assisted editing, review, and code complexity. | &nbsp; |
 
 More builds: [TypeRacer](https://github.com/ar7aditya720-oss/TypeRacer) · [public repositories](https://github.com/ar7aditya720-oss?tab=repositories)
 
