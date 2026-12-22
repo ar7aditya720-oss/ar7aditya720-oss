@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-hero.svg" alt="Aditya Raj — BCA student and aspiring software developer" width="100%" />
+  <img src="./assets/profile-hero.svg" alt=" Aditya Raj — BCA student and aspiring software developer" width="100%" />
   <br />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Building+useful+software;Exploring+AI+%26+full-stack+development;Learning+by+shipping+projects" alt="Animated: building useful software, exploring AI and full-stack development, learning by shipping projects" />
 </p>
