@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+  <title id="title">LocalAI — privacy-first local AI workbench</title>
+  <desc id="desc">A local AI terminal interface surrounded by a protective orbit, showing private on-device processing.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08131c"/><stop offset="1" stop-color="#10162d"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#64f0d1"/><stop offset="1" stop-color="#63cfff"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#45dec2" stop-opacity=".28"/><stop offset="1" stop-color="#45dec2" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="600" height="270" rx="18" fill="url(#bg)"/><circle cx="170" cy="135" r="155" fill="url(#glow)"/>
+  <rect x="1" y="1" width="598" height="268" rx="17" fill="none" stroke="#62e7d0" stroke-opacity=".4"/>
+  <g transform="translate(165 132)">
+    <circle r="57" fill="#102c31" stroke="#65e9ce" stroke-opacity=".7"/>
+    <path d="M-25 9c0-21 11-36 25-36S25-12 25 9v20h-50z" fill="#1d5260" stroke="#85f8e0" stroke-width="2"/>
+    <path d="M-8 9v-18m16 18v-18" stroke="#99fff0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-34 25h68" stroke="#83efd8" stroke-width="3" stroke-linecap="round"/>
+    <circle r="78" fill="none" stroke="#5fead0" stroke-opacity=".45" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="32s" repeatCount="indefinite"/></circle>
+  </g>
+  <rect x="278" y="55" width="255" height="158" rx="11" fill="#070d18" stroke="#416a70"/>
+  <path d="M278 85h255" stroke="#365157"/><circle cx="296" cy="70" r="3" fill="#ff7c94"/><circle cx="307" cy="70" r="3" fill="#ffd46c"/><circle cx="318" cy="70" r="3" fill="#66e7ba"/>
+  <g font-family="ui-monospace,monospace" font-size="10"><text x="298" y="109" fill="#6fe8cf">&gt; localai --private</text><text x="298" y="132" fill="#a2b9c3">model loaded on-device</text><text x="298" y="155" fill="#e1f4ef">Your files stay yours.</text><text x="298" y="187" fill="#63968c">[ local inference / ready ]</text></g>
+  <path d="M76 220h449" stroke="#5de5ce" stroke-opacity=".19"/>
+  <text x="78" y="241" fill="#91b7b2" font-family="ui-monospace,monospace" font-size="10" letter-spacing="2">LOCAL FIRST  /  PRIVATE BY DESIGN</text>
+  <circle cx="499" cy="123" r="3" fill="#63ffd9"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+</svg>

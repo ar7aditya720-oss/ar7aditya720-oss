@@ -1,84 +1,62 @@
-<p align="center">
-  <img src="./assets/profile-hero.svg" alt=" Aditya Raj — BCA student and aspiring software developer" width="100%" />
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=900&amp;color=22D3EE&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Building+useful+software;Exploring+AI+%26+full-stack+development;Learning+by+shipping+projects" alt="Animated: building useful software, exploring AI and full-stack development, learning by shipping projects" />
-</p>
+![ADITYA.DEV — The Digital Developer Universe: a futuristic workstation, holographic code, and orbital geometry](./assets/profile-hero.svg)
 
 <p align="center">
-  <a href="https://github.com/ar7aditya720-oss">GitHub profile</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ar7aditya720-oss?tab=repositories">Public repositories</a>
+  <a href="#about">01 &nbsp; ABOUT</a> &nbsp; ◇ &nbsp;
+  <a href="#tech-arsenal">02 &nbsp; TECH ARSENAL</a> &nbsp; ◇ &nbsp;
+  <a href="#featured-projects">03 &nbsp; PROJECTS</a> &nbsp; ◇ &nbsp;
+  <a href="#github-activity">04 &nbsp; ACTIVITY</a> &nbsp; ◇ &nbsp;
+  <a href="#connect">05 &nbsp; CONNECT</a>
 </p>
 
-## Introduction
+## About
 
-Hi, I'm **Aditya Raj** — a BCA student and aspiring software developer. I enjoy building projects, learning new technologies, and exploring practical ways to solve problems.
+I’m **Aditya Raj**, a BCA student and aspiring software developer. I enjoy building useful projects, learning by shipping, and exploring practical ways to solve problems. My work spans AI-assisted tools, productivity, energy analysis, and web experiences.
 
-## About Me
+> **Current direction** &nbsp; · &nbsp; Full-stack development &nbsp; / &nbsp; AI-enabled experiences &nbsp; / &nbsp; creative technology
 
-- 🎓 Studying for a Bachelor of Computer Applications (BCA).
-- 🛠️ Building projects across AI-assisted tools, productivity, energy analysis, and web experiences.
-- 🌱 Learning by experimenting, shipping projects, and improving them over time.
+## Tech Arsenal
 
-## Technical Skills
+![Technology collection: Python, JavaScript, Java, HTML, CSS, PL/pgSQL, React, FastAPI, Node.js, Three.js, PostgreSQL, REST APIs, GitHub, and AI tools](./assets/tech-arsenal.svg)
 
-### Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,java,html,css&amp;theme=dark" alt="Python, JavaScript, Java, HTML, and CSS icons" height="48" />
-</p>
-
-Python · JavaScript · Java · HTML · CSS · PL/pgSQL
-
-### Frameworks &amp; Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react,fastapi,threejs,postgres,github&amp;theme=dark" alt="React, FastAPI, Three.js, PostgreSQL, and GitHub icons" height="48" />
-</p>
-
-React · FastAPI · Three.js · PostgreSQL · GitHub
-
-## GitHub Statistics
-
-These cards use public GitHub activity and update dynamically. External widgets may take a moment to load.
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ar7aditya720-oss&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=22d3ee&amp;text_color=c9d1d9&amp;icon_color=8b5cf6" alt="GitHub profile statistics for ar7aditya720-oss" />
-</p>
-
-## Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ar7aditya720-oss&amp;theme=dark&amp;hide_border=true&amp;background=0D1117&amp;ring=22D3EE&amp;fire=8B5CF6&amp;currStreakLabel=22D3EE" alt="Contribution streak for ar7aditya720-oss" />
-</p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ar7aditya720-oss&amp;theme=github-compact&amp;hide_border=true&amp;area=true&amp;color=22d3ee&amp;line=8b5cf6&amp;point=22d3ee" alt="Public GitHub contribution activity graph for ar7aditya720-oss" width="100%" />
-</p>
+**Languages** &nbsp; Python · JavaScript · Java · HTML · CSS · PL/pgSQL &nbsp; / &nbsp;
+**Frameworks & tools** &nbsp; React · FastAPI · Node.js · Three.js · PostgreSQL · REST APIs · GitHub · AI tools
 
 ## Featured Projects
 
-- **[WattWise](https://github.com/ar7aditya720-oss/Wattwise)** — AI-powered energy analysis that detects unusual electricity use, estimates potential waste and savings, and offers recommendations. Built with Python, FastAPI, React, and NVIDIA Nemotron.
-- **[inkloom](https://github.com/ar7aditya720-oss/inkloom)** — AI-assisted logo design project combining brand analysis, typography and symbol exploration, and composition tools.
-- **[StudyPilot](https://github.com/ar7aditya720-oss/StudyPilot)** — Student productivity and study-planning platform for tasks, deadlines, weekly plans, and progress tracking.
-- **[CodePilot-AI](https://github.com/ar7aditya720-oss/CodePilot-AI)** — Code-editor project focused on assisted editing, code review, and improving time and space complexity.
-- **[MY-records](https://github.com/ar7aditya720-oss/MY-records)** — A cinematic, interactive 3D portfolio experience built with Three.js.
+| &nbsp; | &nbsp; |
+|:--|:--|
+| [![WattWise energy analysis artwork](./assets/project-wattwise.svg)](https://github.com/ar7aditya720-oss/Wattwise) | [![StudyPilot study planner artwork](./assets/project-studypilot.svg)](https://github.com/ar7aditya720-oss/StudyPilot) |
+| **[WattWise](https://github.com/ar7aditya720-oss/Wattwise)** · Energy-use analysis and recommendations, built with Python, FastAPI, React, and NVIDIA Nemotron. [Live demo ↗](https://wattwise-c2f3.vercel.app/) | **[StudyPilot](https://github.com/ar7aditya720-oss/StudyPilot)** · A student productivity platform for tasks, deadlines, weekly plans, and progress. [Live demo ↗](https://studypilot-nine-plum.vercel.app/) |
+| [![inkloom generative brand studio artwork](./assets/project-inkloom.svg)](https://github.com/ar7aditya720-oss/inkloom) | [![CodePilot AI editor artwork](./assets/project-codepilot.svg)](https://github.com/ar7aditya720-oss/CodePilot-AI) |
+| **[inkloom](https://github.com/ar7aditya720-oss/inkloom)** · A logo-design project exploring brand analysis, typography, symbols, and composition. [Project site ↗](https://inkloom.art) | **[CodePilot-AI](https://github.com/ar7aditya720-oss/CodePilot-AI)** · A code-editor project focused on assisted editing, review, and code complexity. |
+| [![LocalAI private workbench artwork](./assets/project-localai.svg)](https://github.com/ar7aditya720-oss/LocalAI) | [![MY-records 3D portfolio artwork](./assets/project-myrecords.svg)](https://github.com/ar7aditya720-oss/MY-records) |
+| **[LocalAI](https://github.com/ar7aditya720-oss/LocalAI)** · A local AI workbench exploring private, on-device workflows with Python, FastAPI, and Ollama. | **[MY-records](https://github.com/ar7aditya720-oss/MY-records)** · A personal portfolio experiment with an interactive 3D direction. |
 
-## Current Projects & Learning Goals
+More builds: [TypeRacer](https://github.com/ar7aditya720-oss/TypeRacer) · [public repositories](https://github.com/ar7aditya720-oss?tab=repositories)
 
-Recent work includes [CodePilot-AI](https://github.com/ar7aditya720-oss/CodePilot-AI), [WattWise](https://github.com/ar7aditya720-oss/Wattwise), [StudyPilot](https://github.com/ar7aditya720-oss/StudyPilot), and [inkloom](https://github.com/ar7aditya720-oss/inkloom). My learning focus is building useful full-stack products, exploring AI-enabled experiences, and improving as a software developer.
+## GitHub Activity
 
-## Certifications & Achievements
+![Public GitHub account snapshot as of 22 December 2026: 14 repositories, 1 follower, and 3 repository stars](./assets/activity-snapshot.svg)
 
-No certifications or formal achievements are listed in the public account information yet. Add verified credentials here when ready.
+The figures above are a dated snapshot from GitHub’s public API, not a live widget. See my [GitHub profile](https://github.com/ar7aditya720-oss) for the latest contribution graph and repository activity.
 
-## Contact & Social
+## Milestones
 
-- **GitHub:** [@ar7aditya720-oss](https://github.com/ar7aditya720-oss)
+No certifications or formal achievements are listed in my public profile information yet. I’ll add verified credentials here when there’s something to share.
 
-No public email address or other social profile is currently listed on the account.
+## Currently Exploring
+
+```text
+> focus: useful full-stack products
+> exploring: AI-enabled experiences
+> approach: learn by building, iterate with intent
+```
+
+## Connect
+
+[GitHub · @ar7aditya720-oss](https://github.com/ar7aditya720-oss) &nbsp; / &nbsp;
+[Browse my work](https://github.com/ar7aditya720-oss?tab=repositories)
 
 ---
 
-<p align="center"><sub>Designed to stay lightweight, readable, and easy to update. Project details are linked to their source repositories.</sub></p>
+<p align="center"><sub>ADITYA.DEV &nbsp; · &nbsp; A work in progress, built one useful idea at a time.</sub></p>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="270" viewBox="0 0 600 270" role="img" aria-labelledby="title desc">
+  <title id="title">CodePilot AI — code editor concept</title>
+  <desc id="desc">A dark code editor with a diff view, review markers, and an AI-assisted refactoring motif.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#10152b"/></linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#59e0ff"/><stop offset="1" stop-color="#9d7cff"/></linearGradient>
+  </defs>
+  <rect width="600" height="270" rx="18" fill="url(#bg)"/><rect x="1" y="1" width="598" height="268" rx="17" fill="none" stroke="#64dfff" stroke-opacity=".4"/>
+  <rect x="63" y="48" width="474" height="174" rx="11" fill="#070c18" stroke="#425b94"/>
+  <path d="M63 81h474M133 81v141" stroke="#34466f"/><circle cx="85" cy="64" r="4" fill="#ff7c94"/><circle cx="99" cy="64" r="4" fill="#ffd36c"/><circle cx="113" cy="64" r="4" fill="#66e7ba"/>
+  <g font-family="ui-monospace,monospace" font-size="10"><text x="153" y="67" fill="#aebbe0">assistant/refactor.ts</text><text x="82" y="103" fill="#687ba8">01</text><text x="146" y="103" fill="#c08aff">function</text><text x="202" y="103" fill="#e1e9ff"> optimize(code) {</text><text x="82" y="128" fill="#687ba8">02</text><text x="146" y="128" fill="#67e8c9">  review</text><text x="196" y="128" fill="#e1e9ff">(complexity)</text><text x="82" y="153" fill="#687ba8">03</text><text x="146" y="153" fill="#ff8fbc">- return</text><text x="198" y="153" fill="#9ba8c7"> legacy;</text><text x="146" y="178" fill="#6de8bf">+ return</text><text x="198" y="178" fill="#e1e9ff"> improved;</text><text x="82" y="203" fill="#687ba8">04</text><text x="146" y="203" fill="#e1e9ff">}</text></g>
+  <path d="M436 115h73m-16-9 16 9-16 9" fill="none" stroke="url(#blue)" stroke-width="2"/>
+  <rect x="451" y="143" width="60" height="32" rx="6" fill="#151f3e" stroke="#647cff"/><text x="481" y="163" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9" fill="#83e9ff">REVIEW</text>
+  <circle cx="493" cy="104" r="15" fill="none" stroke="#9d7cff" stroke-opacity=".55"><animate attributeName="r" values="13;19;13" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
