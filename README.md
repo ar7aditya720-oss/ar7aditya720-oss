@@ -36,7 +36,7 @@ More builds: [TypeRacer](https://github.com/ar7aditya720-oss/TypeRacer) · [publ
 
 ## GitHub Activity
 
-![Public GitHub account snapshot as of 22 December 2026: 14 repositories, 1 follower, and 3 repository stars](./assets/activity-snapshot.svg)
+![Public GitHub account snapshot as of 25 December 2026: 156 contributions in the last year, a 4-day streak, 15 repositories, 2 followers, and 16 repository stars](./assets/activity-snapshot.svg)
 
 The figures above are a dated snapshot from GitHub’s public API, not a live widget. See my [GitHub profile](https://github.com/ar7aditya720-oss) for the latest contribution graph and repository activity.
 
