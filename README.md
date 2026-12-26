@@ -18,7 +18,7 @@
 > **IDENTITY:** Find me on GitHub as **[@ar7aditya720-oss](https://github.com/ar7aditya720-oss)**.
 
 <a id="language-power-ranks"></a>
-<p align="center"><img src="assets/power-stats.svg" alt="Language power ranks: JavaScript, HTML and CSS 92%; Python 85%; Java 80%; C and C++ 78%; SQL and Firebase 75%" width="860"></p>
+<p align="center"><img src="assets/power-stats.svg" alt="Language power ranks: JavaScript, HTML and CSS 92%; Python 85%; Java 80%; SQL and Firebase 75%" width="860"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-00D4FF?style=for-the-badge&logo=react&logoColor=111111" alt="React">
@@ -50,15 +50,15 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🟦 CHAPTER 03: MAXHAIR & GULLYHOUSE</strong><br>
-      Live client websites deployed on Firebase Hosting.<br>
-      <a href="https://hairmax-68c74.web.app/">MAXHAIR ↗</a> &nbsp; · &nbsp;
-      <a href="https://gullyhouse-ca0fa.web.app">GULLYHOUSE ↗</a>
+      <strong>🟦 CHAPTER 03: LOCALAI</strong><br>
+      A self-hosted AI workbench that uses local Ollama models for document retrieval, OCR, generation, and other private, on-device tasks.<br>
+      <a href="https://github.com/ar7aditya720-oss/LocalAI">EXPLORE LOCALAI ↗</a>
     </td>
     <td width="50%" valign="top">
-      <strong>🟥 CHAPTER 04: UNIVERSAL-CLIPPER</strong><br>
-      Automated vertical 9:16 video clipping pipeline powered by Python, faster-whisper, MediaPipe, and FFmpeg.<br>
-      <a href="https://github.com/ar7aditya720-oss/universal-clipper">OPEN THE PIPELINE ↗</a>
+      <strong>🟥 CHAPTER 04: WATTWISE</strong><br>
+      AI-powered energy analysis platform that detects unusual electricity consumption and recommends ways to save energy and cost.<br>
+      <a href="https://github.com/ar7aditya720-oss/Wattwise">POWER UP WATTWISE ↗</a> &nbsp; · &nbsp;
+      <a href="https://wattwise-c2f3.vercel.app/">LIVE DEMO ↗</a>
     </td>
   </tr>
 </table>
