@@ -22,9 +22,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-00D4FF?style=for-the-badge&logo=react&logoColor=111111" alt="React">
-  <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js">
+  
   <img src="https://img.shields.io/badge/Node.js-FFD60A?style=for-the-badge&logo=nodedotjs&logoColor=111111" alt="Node.js">
-  <img src="https://img.shields.io/badge/Socket.IO-FF3B30?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO">
   <img src="https://img.shields.io/badge/Firebase-FFD60A?style=for-the-badge&logo=firebase&logoColor=111111" alt="Firebase">
   <img src="https://img.shields.io/badge/Supabase-00D4FF?style=for-the-badge&logo=supabase&logoColor=111111" alt="Supabase">
   <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel">
