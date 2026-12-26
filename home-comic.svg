@@ -73,7 +73,7 @@
       <circle cx="114" cy="128" r="71" fill="#111111"/>
       <circle cx="110" cy="123" r="68" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
       <circle cx="110" cy="123" r="58" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
-      <image id="avatarImg" href="avtar.jpeg" x="50" y="59" width="120" height="120" preserveAspectRatio="xMidYMin slice" clip-path="url(#portrait)"/>
+      <image id="avtarImg" href="avtar.svg" x="50" y="59" width="120" height="120" preserveAspectRatio="xMidYMin slice" clip-path="url(#portrait)"/>
       
       <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
       <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
@@ -93,7 +93,7 @@
   </div>
 
   <div class="controls">
-    <label class="btn" for="upload">Upload avtar.jpeg</label>
+    <label class="btn" for="upload">Upload avtar.svg</label>
     <input id="upload" type="file" accept="image/*" />
     <button id="downloadBtn">Download Embedded SVG</button>
   </div>
