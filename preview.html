@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aditya Raj — Comic Banner Preview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 24px;
+      background: #0d1117;
+      color: #f0f6fc;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    .canvas-wrap {
+      width: 100%;
+      max-width: 900px;
+      padding: 20px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+    svg { width: 100%; height: auto; display: block; }
+    .controls { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+    button, label.btn {
+      cursor: pointer;
+      padding: 10px 18px;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+      background: #21262d;
+      color: #f0f6fc;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    button:hover, label.btn:hover { background: #30363d; }
+    input[type="file"] { display: none; }
+    .hint { font-size: 13px; color: #8b949e; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="canvas-wrap">
+    <svg id="banner" xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-labelledby="title desc">
+      <title id="title">Aditya Raj — full-stack and AI developer</title>
+      <desc id="desc">Pop-art comic banner with an anime portrait badge, developer title, speech bubble, and issue badge.</desc>
+      <defs>
+        <linearGradient id="paper" x2="1" y2="1">
+          <stop stop-color="#FFF9E6"/>
+          <stop offset="1" stop-color="#FFD60A"/>
+        </linearGradient>
+        <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+          <circle cx="3" cy="3" r="1.8" fill="#111111" opacity=".19"/>
+        </pattern>
+        <pattern id="red-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+          <circle cx="3" cy="3" r="1.5" fill="#111111" opacity=".25"/>
+        </pattern>
+        <clipPath id="portrait">
+          <circle cx="110" cy="123" r="58"/>
+        </clipPath>
+      </defs>
+      <rect x="8" y="8" width="844" height="224" rx="8" fill="#111111"/>
+      <rect x="3" y="3" width="844" height="224" rx="8" fill="url(#paper)" stroke="#111111" stroke-width="4"/>
+      <path d="M4 4h250L60 226H4z" fill="url(#dots)"/>
+      <path d="M742 4h104v223H680z" fill="url(#dots)"/>
+      <path d="M130 35l17 25 30-7-10 29 23 19-30 7-4 31-22-22-27 15 7-31-25-17 30-6z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
+      <circle cx="114" cy="128" r="71" fill="#111111"/>
+      <circle cx="110" cy="123" r="68" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
+      <circle cx="110" cy="123" r="58" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
+      <image id="avatarImg" href="avtar.jpeg" x="50" y="59" width="120" height="120" preserveAspectRatio="xMidYMin slice" clip-path="url(#portrait)"/>
+      <circle cx="110" cy="123" r="58" fill="none" stroke="#111111" stroke-width="3.5"/>
+      <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
+      <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
+      <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
+      <text x="389" y="139" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="17" font-weight="900" letter-spacing=".4" fill="#FFF9E6">FULL-STACK &amp; AI DEVELOPER // RANCHI, INDIA</text>
+      <path d="M627 43h190q14 0 14 14v83q0 14-14 14H665l-27 23 8-23h-19q-14 0-14-14v-24l-48-13 48-13V57q0-14 14-14z" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
+      <path d="M613 54h204v85H613z" fill="url(#dots)"/>
+      <text x="716" y="76" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="15" font-weight="900" fill="#111111">
+        <tspan x="716" dy="0">I BUILD VOICE AI</tspan>
+        <tspan x="716" dy="19">ASSISTANTS, 3D WEB</tspan>
+        <tspan x="716" dy="19">APPS &amp; SLEEK</tspan>
+        <tspan x="716" dy="19">INTERFACES!</tspan>
+      </text>
+      <path d="M764 187l59 2-10 29-60-3z" fill="#FFD60A" stroke="#111111" stroke-width="3"/>
+      <text x="792" y="206" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="12" font-weight="900" fill="#111111">ISSUE #01 • 2026</text>
+      <path d="M212 184l10 14 15-8-2 17 17 4-14 11 6 9h-35z" fill="#2563EB" stroke="#111111" stroke-width="3"/>
+    </svg>
+  </div>
+
+  <div class="controls">
+    <label class="btn" for="upload">Upload avtar.jpeg</label>
+    <input id="upload" type="file" accept="image/*" />
+    <button id="downloadBtn">Download Embedded SVG</button>
+  </div>
+  <p class="hint">Tip: Upload <strong>avtar.jpeg</strong> once, then click <strong>Download Embedded SVG</strong> to get a GitHub-ready file that works everywhere.</p>
+
+  <script>
+    const upload = document.getElementById('upload');
+    const avatarImg = document.getElementById('avatarImg');
+    const downloadBtn = document.getElementById('downloadBtn');
+    const svg = document.getElementById('banner');
+
+    upload.addEventListener('change', (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => avatarImg.setAttribute('href', reader.result);
+      reader.readAsDataURL(file);
+    });
+
+    downloadBtn.addEventListener('click', () => {
+      const blob = new Blob([svg.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'header-comic.svg';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+  </script>
+</body>
+</html>
