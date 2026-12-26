@@ -1,62 +1,77 @@
-![ADITYA.DEV — The Digital Developer Universe: a futuristic workstation, holographic code, and orbital geometry](./assets/profile-hero.svg)
-
 <p align="center">
-  <a href="#about">01 &nbsp; ABOUT</a> &nbsp; ◇ &nbsp;
-  <a href="#tech-arsenal">02 &nbsp; TECH ARSENAL</a> &nbsp; ◇ &nbsp;
-  <a href="#featured-projects">03 &nbsp; PROJECTS</a> &nbsp; ◇ &nbsp;
-  <a href="#github-activity">04 &nbsp; ACTIVITY</a> &nbsp; ◇ &nbsp;
-  <a href="#connect">05 &nbsp; CONNECT</a>
+  <img src="assets/header-comic.svg" alt="Aditya Raj — full-stack and AI developer from Ranchi, India" width="860">
 </p>
 
-## About
+<p align="center">
+  <a href="#the-story-so-far">THE STORY</a> &nbsp; ◆ &nbsp;
+  <a href="#language-power-ranks">POWER RANKS</a> &nbsp; ◆ &nbsp;
+  <a href="#featured-chapters">PROJECTS</a> &nbsp; ◆ &nbsp;
+  <a href="#to-be-continued">CONTACT</a>
+</p>
 
-I’m **Aditya Raj**, a BCA student and aspiring software developer. I enjoy building useful projects, learning by shipping, and exploring practical ways to solve problems. My work spans AI-assisted tools, productivity, energy analysis, and web experiences.
+<a id="the-story-so-far"></a>
+<p align="center"><img src="assets/story-banner.svg" alt="The story so far" width="860"></p>
 
-> **Current direction** &nbsp; · &nbsp; Full-stack development &nbsp; / &nbsp; AI-enabled experiences &nbsp; / &nbsp; creative technology
+> **ORIGIN STORY:** I’m a **BCA (Hons with Research) student at Amity University Jharkhand**.<br>
+> **IN THE FIELD:** Freelance frontend & web developer building responsive websites for local businesses.<br>
+> **NEXT FRONTIER:** AI builder experimenting with voice assistants, autonomous agents, and 3D web apps.<br>
+> **IDENTITY:** Find me on GitHub as **[@ar7aditya720-oss](https://github.com/ar7aditya720-oss)**.
 
-## Tech Arsenal
+<a id="language-power-ranks"></a>
+<p align="center"><img src="assets/power-stats.svg" alt="Language power ranks: JavaScript, HTML and CSS 92%; Python 85%; Java 80%; C and C++ 78%; SQL and Firebase 75%" width="860"></p>
 
-![Technology collection: Python, JavaScript, Java, HTML, CSS, PL/pgSQL, React, FastAPI, Node.js, Three.js, PostgreSQL, REST APIs, GitHub, and AI tools](./assets/tech-arsenal.svg)
+<p align="center">
+  <img src="https://img.shields.io/badge/React-00D4FF?style=for-the-badge&logo=react&logoColor=111111" alt="React">
+  <img src="https://img.shields.io/badge/Three.js-111111?style=for-the-badge&logo=threedotjs&logoColor=FFFFFF" alt="Three.js">
+  <img src="https://img.shields.io/badge/Node.js-FFD60A?style=for-the-badge&logo=nodedotjs&logoColor=111111" alt="Node.js">
+  <img src="https://img.shields.io/badge/Socket.IO-FF3B30?style=for-the-badge&logo=socketdotio&logoColor=FFFFFF" alt="Socket.IO">
+  <img src="https://img.shields.io/badge/Firebase-FFD60A?style=for-the-badge&logo=firebase&logoColor=111111" alt="Firebase">
+  <img src="https://img.shields.io/badge/Supabase-00D4FF?style=for-the-badge&logo=supabase&logoColor=111111" alt="Supabase">
+  <img src="https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel">
+  <img src="https://img.shields.io/badge/VS_Code-2563EB?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF" alt="Visual Studio Code">
+  <img src="https://img.shields.io/badge/Git-FF3B30?style=for-the-badge&logo=git&logoColor=FFFFFF" alt="Git">
+</p>
 
-**Languages** &nbsp; Python · JavaScript · Java · HTML · CSS · PL/pgSQL &nbsp; / &nbsp;
-**Frameworks & tools** &nbsp; React · FastAPI · Node.js · Three.js · PostgreSQL · REST APIs · GitHub · AI tools
+<a id="featured-chapters"></a>
+<p align="center"><img src="assets/chapters-banner.svg" alt="Featured chapters — projects" width="860"></p>
 
-## Featured Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🟥 CHAPTER 01: ANA</strong><br>
+      Voice-activated desktop & mobile AI assistant with wake-word detection and a Siri-style overlay.<br>
+      <a href="https://github.com/ar7aditya720-oss/Ana-">READ THE ISSUE ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>🟨 CHAPTER 02: TYPE RACER</strong><br>
+      Real-time 3D multiplayer typing racing game built with React, Three.js, Node.js, and Socket.IO.<br>
+      <a href="https://github.com/ar7aditya720-oss/TypeRacer">RACE INTO THE REPO ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>🟦 CHAPTER 03: MAXHAIR & GULLYHOUSE</strong><br>
+      Live client websites deployed on Firebase Hosting.<br>
+      <a href="https://hairmax-68c74.web.app/">MAXHAIR ↗</a> &nbsp; · &nbsp;
+      <a href="https://gullyhouse-ca0fa.web.app">GULLYHOUSE ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>🟥 CHAPTER 04: UNIVERSAL-CLIPPER</strong><br>
+      Automated vertical 9:16 video clipping pipeline powered by Python, faster-whisper, MediaPipe, and FFmpeg.<br>
+      <a href="https://github.com/ar7aditya720-oss/universal-clipper">OPEN THE PIPELINE ↗</a>
+    </td>
+  </tr>
+</table>
 
-| &nbsp; | &nbsp; |
-|:--|:--|
-| [![LocalAI privacy-first AI workbench artwork](./assets/project-localai.svg)](https://github.com/ar7aditya720-oss/LocalAI) | [![WattWise energy analysis artwork](./assets/project-wattwise.svg)](https://github.com/ar7aditya720-oss/Wattwise) |
-| **[LocalAI](https://github.com/ar7aditya720-oss/LocalAI)** · A self-hosted Python workbench that routes tasks to local Ollama models. It includes local document retrieval, OCR, document generation, sandboxed code execution, and network auditing. | **[WattWise](https://github.com/ar7aditya720-oss/Wattwise)** · Energy-use analysis and recommendations, built with Python, FastAPI, React, and NVIDIA Nemotron. [Live demo ↗](https://wattwise-c2f3.vercel.app/) |
-| [![StudyPilot study planner artwork](./assets/project-studypilot.svg)](https://github.com/ar7aditya720-oss/StudyPilot) | [![inkloom generative brand studio artwork](./assets/project-inkloom.svg)](https://github.com/ar7aditya720-oss/inkloom) |
-| **[StudyPilot](https://github.com/ar7aditya720-oss/StudyPilot)** · A student productivity platform for tasks, deadlines, weekly plans, and progress. [Live demo ↗](https://studypilot-nine-plum.vercel.app/) | **[inkloom](https://github.com/ar7aditya720-oss/inkloom)** · A logo-design project exploring brand analysis, typography, symbols, and composition. [Project site ↗](https://inkloom.art) |
-| [![CodePilot AI editor artwork](./assets/project-codepilot.svg)](https://github.com/ar7aditya720-oss/CodePilot-AI) | &nbsp; |
-| **[CodePilot-AI](https://github.com/ar7aditya720-oss/CodePilot-AI)** · A code-editor project focused on assisted editing, review, and code complexity. | &nbsp; |
+<h3 align="center">📊 THE GITHUB SCOREBOARD</h3>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ar7aditya720-oss&show_icons=true&hide_border=false&theme=light&bg_color=FFF9E6&title_color=FF3B30&text_color=111111&icon_color=FFD60A&border_color=111111" alt="GitHub stats for Aditya Raj" height="165">
+  <img src="https://streak-stats.demolab.com?user=ar7aditya720-oss&theme=light&hide_border=false&background=FFF9E6&ring=FF3B30&fire=FFD60A&currStreakLabel=111111&sideLabels=111111&sideNums=111111&dates=2563EB&border=111111" alt="GitHub contribution streak" height="165">
+</p>
 
-More builds: [TypeRacer](https://github.com/ar7aditya720-oss/TypeRacer) · [public repositories](https://github.com/ar7aditya720-oss?tab=repositories)
-
-## GitHub Activity
-
-![Public GitHub account snapshot as of 25 December 2026: 156 contributions in the last year, a 4-day streak, 15 repositories, 2 followers, and 16 repository stars](./assets/activity-snapshot.svg)
-
-The figures above are a dated snapshot from GitHub’s public API, not a live widget. See my [GitHub profile](https://github.com/ar7aditya720-oss) for the latest contribution graph and repository activity.
-
-## Milestones
-
-No certifications or formal achievements are listed in my public profile information yet. I’ll add verified credentials here when there’s something to share.
-
-## Currently Exploring
-
-```text
-> focus: useful full-stack products
-> exploring: AI-enabled experiences
-> approach: learn by building, iterate with intent
-```
-
-## Connect
-
-[GitHub · @ar7aditya720-oss](https://github.com/ar7aditya720-oss) &nbsp; / &nbsp;
-[Browse my work](https://github.com/ar7aditya720-oss?tab=repositories)
-
----
-
-<p align="center"><sub>ADITYA.DEV &nbsp; · &nbsp; A work in progress, built one useful idea at a time.</sub></p>
+<a id="to-be-continued"></a>
+<h2 align="center">💥 TO BE CONTINUED... 💥</h2>
+<p align="center">
+  <a href="mailto:ar7aditya720@gmail.com"><img src="https://img.shields.io/badge/EMAIL-FF3B30?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email Aditya"></a>
+  <a href="https://github.com/ar7aditya720-oss"><img src="https://img.shields.io/badge/GITHUB-111111?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Aditya on GitHub"></a>
+</p>

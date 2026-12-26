@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-labelledby="title desc">
+  <title id="title">Aditya Raj — full-stack and AI developer</title>
+  <desc id="desc">Pop-art comic banner with an AR portrait badge, developer title, speech bubble, and issue badge.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#FFF9E6"/>
+      <stop offset="1" stop-color="#FFD60A"/>
+    </linearGradient>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#111111" opacity=".19"/>
+    </pattern>
+    <pattern id="red-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#111111" opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect x="8" y="8" width="844" height="224" rx="8" fill="#111111"/>
+  <rect x="3" y="3" width="844" height="224" rx="8" fill="url(#paper)" stroke="#111111" stroke-width="4"/>
+  <path d="M4 4h250L60 226H4z" fill="url(#dots)"/>
+  <path d="M742 4h104v223H680z" fill="url(#dots)"/>
+  <path d="M130 35l17 25 30-7-10 29 23 19-30 7-4 31-22-22-27 15 7-31-25-17 30-6z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
+  <circle cx="114" cy="128" r="69" fill="#111111"/>
+  <circle cx="110" cy="123" r="66" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
+  <circle cx="110" cy="123" r="56" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
+  <path d="M75 152c7-22 21-32 37-32s30 10 37 32" fill="#2563EB" stroke="#111111" stroke-width="4"/>
+  <circle cx="112" cy="99" r="21" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
+  <text x="111" y="183" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="23" font-weight="900" fill="#111111">AR</text>
+  <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
+  <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
+  <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
+  <text x="389" y="139" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="17" font-weight="900" letter-spacing=".4" fill="#FFF9E6">FULL-STACK &amp; AI DEVELOPER // RANCHI, INDIA</text>
+  <path d="M627 43h190q14 0 14 14v83q0 14-14 14H665l-27 23 8-23h-19q-14 0-14-14v-24l-48-13 48-13V57q0-14 14-14z" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
+  <path d="M613 54h204v85H613z" fill="url(#dots)"/>
+  <text x="716" y="76" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="15" font-weight="900" fill="#111111">
+    <tspan x="716" dy="0">I BUILD VOICE AI</tspan>
+    <tspan x="716" dy="19">ASSISTANTS, 3D WEB</tspan>
+    <tspan x="716" dy="19">APPS &amp; SLEEK</tspan>
+    <tspan x="716" dy="19">INTERFACES!</tspan>
+  </text>
+  <path d="M764 187l59 2-10 29-60-3z" fill="#FFD60A" stroke="#111111" stroke-width="3"/>
+  <text x="792" y="206" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="12" font-weight="900" fill="#111111">ISSUE #01 • 2026</text>
+  <path d="M212 184l10 14 15-8-2 17 17 4-14 11 6 9h-35z" fill="#2563EB" stroke="#111111" stroke-width="3"/>
+</svg>

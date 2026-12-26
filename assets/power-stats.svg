@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="220" viewBox="0 0 860 220" role="img" aria-labelledby="title desc">
+  <title id="title">Language Power Ranks</title>
+  <desc id="desc">Comic-style bars for JavaScript, HTML and CSS at 92 percent; Python 85 percent; Java 80 percent; C and C++ 78 percent; SQL and Firebase 75 percent.</desc>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.5" fill="#111111" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect x="8" y="8" width="844" height="204" rx="7" fill="#111111"/>
+  <rect x="3" y="3" width="844" height="204" rx="7" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
+  <path d="M22 10l474 1-13 42-476-1z" fill="#FFD60A" stroke="#111111" stroke-width="4"/>
+  <path d="M22 10l474 1-13 42-476-1z" fill="url(#dots)"/>
+  <text x="34" y="39" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="25" font-weight="900" letter-spacing=".5" fill="#111111">⚡ LANGUAGE POWER RANKS</text>
+  <g font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="14" font-weight="900" fill="#111111">
+    <text x="24" y="82">JAVASCRIPT / HTML / CSS</text>
+    <text x="24" y="107">PYTHON</text>
+    <text x="24" y="132">JAVA</text>
+    <text x="24" y="157">C / C++</text>
+    <text x="24" y="182">SQL &amp; FIREBASE</text>
+  </g>
+  <g fill="#FFF9E6" stroke="#111111" stroke-width="3">
+    <rect x="259" y="68" width="535" height="18" rx="3" fill="#111111" stroke="none"/>
+    <rect x="259" y="93" width="535" height="18" rx="3" fill="#111111" stroke="none"/>
+    <rect x="259" y="118" width="535" height="18" rx="3" fill="#111111" stroke="none"/>
+    <rect x="259" y="143" width="535" height="18" rx="3" fill="#111111" stroke="none"/>
+    <rect x="259" y="168" width="535" height="18" rx="3" fill="#111111" stroke="none"/>
+    <rect x="255" y="64" width="535" height="18" rx="3"/>
+    <rect x="255" y="89" width="535" height="18" rx="3"/>
+    <rect x="255" y="114" width="535" height="18" rx="3"/>
+    <rect x="255" y="139" width="535" height="18" rx="3"/>
+    <rect x="255" y="164" width="535" height="18" rx="3"/>
+  </g>
+  <g stroke="#111111" stroke-width="2">
+    <rect x="258" y="67" width="486" height="12" fill="#FF3B30"/>
+    <rect x="258" y="67" width="486" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="92" width="450" height="12" fill="#00D4FF"/>
+    <rect x="258" y="92" width="450" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="117" width="424" height="12" fill="#FFD60A"/>
+    <rect x="258" y="117" width="424" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="142" width="413" height="12" fill="#2563EB"/>
+    <rect x="258" y="142" width="413" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="167" width="397" height="12" fill="#FF3B30"/>
+    <rect x="258" y="167" width="397" height="12" fill="url(#dots)" stroke="none"/>
+  </g>
+  <g font-family="Impact, 'Arial Black', sans-serif" font-size="15" font-weight="900" text-anchor="end" fill="#111111">
+    <text x="829" y="80">92%</text>
+    <text x="829" y="105">85%</text>
+    <text x="829" y="130">80%</text>
+    <text x="829" y="155">78%</text>
+    <text x="829" y="180">75%</text>
+  </g>
+</svg>
