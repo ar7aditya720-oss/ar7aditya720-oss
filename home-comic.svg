@@ -74,8 +74,7 @@
       <circle cx="110" cy="123" r="68" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
       <circle cx="110" cy="123" r="58" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
       <image id="avatarImg" href="avtar.jpeg" x="50" y="59" width="120" height="120" preserveAspectRatio="xMidYMin slice" clip-path="url(#portrait)"/>
-      <circle cx="110" cy="123" r="58" fill="none" stroke="#111111" stroke-width="3.5"/>
-      <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
+      
       <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
       <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
       <text x="389" y="139" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="17" font-weight="900" letter-spacing=".4" fill="#FFF9E6">FULL-STACK &amp; AI DEVELOPER // RANCHI, INDIA</text>
