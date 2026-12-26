@@ -75,7 +75,7 @@
   <circle cx="114" cy="128" r="69" fill="#111111"/>
   <circle cx="110" cy="123" r="66" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
   <circle cx="110" cy="123" r="56" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
-  <image href="../avtar.png.jpeg" x="54" y="67" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+  <image href="avtar.jpeg" x="54" y="67" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
   <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
   <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
   <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
