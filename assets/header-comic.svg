@@ -1,126 +1,192 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aditya Raj — Comic Banner Preview</title>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter for UI and Bangers for the comic banner -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    /* Subtle dark grid background so the pop-art comic banner stands out */
     body {
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 20px;
-      padding: 24px;
-      background: #0d1117;
-      color: #f0f6fc;
-      font-family: system-ui, -apple-system, sans-serif;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: #0b0d10;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
     }
-    .canvas-wrap {
+
+    /* Make the embedded SVG scale fluidly while keeping its exact aspect ratio */
+    .banner-wrapper svg {
       width: 100%;
-      max-width: 900px;
-      padding: 20px;
-      background: #161b22;
-      border: 1px solid #30363d;
-      border-radius: 12px;
-      box-shadow: 0 12px 32px rgba(0,0,0,0.45);
+      height: auto;
+      display: block;
     }
-    svg { width: 100%; height: auto; display: block; }
-    .controls { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
-    button, label.btn {
-      cursor: pointer;
-      padding: 10px 18px;
-      border-radius: 8px;
-      border: 1px solid #30363d;
-      background: #21262d;
-      color: #f0f6fc;
-      font-size: 14px;
-      font-weight: 600;
-    }
-    button:hover, label.btn:hover { background: #30363d; }
-    input[type="file"] { display: none; }
   </style>
 </head>
-<body>
-  <div class="canvas-wrap">
-    <svg id="banner" xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-labelledby="title desc">
-      <title id="title">Aditya Raj — full-stack and AI developer</title>
-      <desc id="desc">Pop-art comic banner with an anime portrait badge, developer title, speech bubble, and issue badge.</desc>
-      <defs>
-        <linearGradient id="paper" x2="1" y2="1">
-          <stop stop-color="#FFF9E6"/>
-          <stop offset="1" stop-color="#FFD60A"/>
-        </linearGradient>
-        <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
-          <circle cx="3" cy="3" r="1.8" fill="#111111" opacity=".19"/>
-        </pattern>
-        <pattern id="red-dots" width="10" height="10" patternUnits="userSpaceOnUse">
-          <circle cx="3" cy="3" r="1.5" fill="#111111" opacity=".25"/>
-        </pattern>
-        <clipPath id="portrait">
-          <circle cx="110" cy="123" r="58"/>
-        </clipPath>
-      </defs>
-      <rect x="8" y="8" width="844" height="224" rx="8" fill="#111111"/>
-      <rect x="3" y="3" width="844" height="224" rx="8" fill="url(#paper)" stroke="#111111" stroke-width="4"/>
-      <path d="M4 4h250L60 226H4z" fill="url(#dots)"/>
-      <path d="M742 4h104v223H680z" fill="url(#dots)"/>
-      <path d="M130 35l17 25 30-7-10 29 23 19-30 7-4 31-22-22-27 15 7-31-25-17 30-6z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
-      <circle cx="114" cy="128" r="71" fill="#111111"/>
-      <circle cx="110" cy="123" r="68" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
-      <circle cx="110" cy="123" r="58" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
-      <image id="avatarImg" href="avtar.png.jpeg" x="50" y="59" width="120" height="120" preserveAspectRatio="xMidYMin slice" clip-path="url(#portrait)"/>
-      <circle cx="110" cy="123" r="58" fill="none" stroke="#111111" stroke-width="3.5"/>
-      <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
-      <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
-      <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
-      <text x="389" y="139" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="17" font-weight="900" letter-spacing=".4" fill="#FFF9E6">FULL-STACK &amp; AI DEVELOPER // RANCHI, INDIA</text>
-      <path d="M627 43h190q14 0 14 14v83q0 14-14 14H665l-27 23 8-23h-19q-14 0-14-14v-24l-48-13 48-13V57q0-14 14-14z" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
-      <path d="M613 54h204v85H613z" fill="url(#dots)"/>
-      <text x="716" y="76" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="15" font-weight="900" fill="#111111">
-        <tspan x="716" dy="0">I BUILD VOICE AI</tspan>
-        <tspan x="716" dy="19">ASSISTANTS, 3D WEB</tspan>
-        <tspan x="716" dy="19">APPS &amp; SLEEK</tspan>
-        <tspan x="716" dy="19">INTERFACES!</tspan>
-      </text>
-      <path d="M764 187l59 2-10 29-60-3z" fill="#FFD60A" stroke="#111111" stroke-width="3"/>
-      <text x="792" y="206" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="12" font-weight="900" fill="#111111">ISSUE #01 • 2026</text>
-      <path d="M212 184l10 14 15-8-2 17 17 4-14 11 6 9h-35z" fill="#2563EB" stroke="#111111" stroke-width="3"/>
-    </svg>
-  </div>
+<body class="min-h-screen text-zinc-100 flex flex-col items-center justify-center p-4 sm:p-8">
 
-  <div class="controls">
-    <label class="btn" for="upload">Upload Avatar</label>
-    <input id="upload" type="file" accept="image/*" />
-    <button id="downloadBtn">Download SVG</button>
-  </div>
+  <!-- Main Container -->
+  <main class="w-full max-w-4xl flex flex-col items-center gap-6">
+
+    <!-- Header -->
+    <div class="text-center space-y-1">
+      <p class="text-xs font-medium uppercase tracking-widest text-zinc-500">Live SVG Preview</p>
+      <h1 class="text-lg sm:text-xl font-semibold text-zinc-200">Aditya Raj — Pop-Art Comic Banner</h1>
+    </div>
+
+    <!-- Subtle Dark Frame holding the exact SVG verbatim -->
+    <div class="w-full rounded-2xl border border-zinc-800 bg-zinc-950/80 p-3 sm:p-6 shadow-2xl shadow-black/60 backdrop-blur-sm">
+      <div id="bannerContainer" class="banner-wrapper w-full overflow-hidden rounded-lg">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="240" viewBox="0 0 860 240" role="img" aria-labelledby="title desc">
+  <title id="title">Aditya Raj — full-stack and AI developer</title>
+  <desc id="desc">Pop-art comic banner with an AR portrait badge, developer title, speech bubble, and issue badge.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop stop-color="#FFF9E6"/>
+      <stop offset="1" stop-color="#FFD60A"/>
+    </linearGradient>
+    <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#111111" opacity=".19"/>
+    </pattern>
+    <pattern id="red-dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.5" fill="#111111" opacity=".25"/>
+    </pattern>
+    <clipPath id="portrait">
+      <circle cx="110" cy="123" r="56"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="844" height="224" rx="8" fill="#111111"/>
+  <rect x="3" y="3" width="844" height="224" rx="8" fill="url(#paper)" stroke="#111111" stroke-width="4"/>
+  <path d="M4 4h250L60 226H4z" fill="url(#dots)"/>
+  <path d="M742 4h104v223H680z" fill="url(#dots)"/>
+  <path d="M130 35l17 25 30-7-10 29 23 19-30 7-4 31-22-22-27 15 7-31-25-17 30-6z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
+  <circle cx="114" cy="128" r="69" fill="#111111"/>
+  <circle cx="110" cy="123" r="66" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
+  <circle cx="110" cy="123" r="56" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
+  <image href="../avtar.png.jpeg" x="54" y="67" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
+  <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
+  <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
+  <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
+  <text x="389" y="139" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="17" font-weight="900" letter-spacing=".4" fill="#FFF9E6">FULL-STACK &amp; AI DEVELOPER // RANCHI, INDIA</text>
+  <path d="M627 43h190q14 0 14 14v83q0 14-14 14H665l-27 23 8-23h-19q-14 0-14-14v-24l-48-13 48-13V57q0-14 14-14z" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
+  <path d="M613 54h204v85H613z" fill="url(#dots)"/>
+  <text x="716" y="76" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="15" font-weight="900" fill="#111111">
+    <tspan x="716" dy="0">I BUILD VOICE AI</tspan>
+    <tspan x="716" dy="19">ASSISTANTS, 3D WEB</tspan>
+    <tspan x="716" dy="19">APPS &amp; SLEEK</tspan>
+    <tspan x="716" dy="19">INTERFACES!</tspan>
+  </text>
+  <path d="M764 187l59 2-10 29-60-3z" fill="#FFD60A" stroke="#111111" stroke-width="3"/>
+  <text x="792" y="206" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-size="12" font-weight="900" fill="#111111">ISSUE #01 • 2026</text>
+  <path d="M212 184l10 14 15-8-2 17 17 4-14 11 6 9h-35z" fill="#2563EB" stroke="#111111" stroke-width="3"/>
+</svg>
+      </div>
+    </div>
+
+    <!-- Note & Optional Local Avatar Uploader -->
+    <div class="w-full rounded-xl border border-zinc-800/90 bg-zinc-900/60 p-4 sm:p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <p class="text-xs sm:text-sm text-zinc-400 leading-relaxed">
+        <span class="font-medium text-zinc-200">Note:</span>
+        The portrait image (<code class="rounded bg-zinc-800 px-1.5 py-0.5 text-zinc-300 font-mono text-xs">../avatar.png.jpeg</code>) won’t load in this standalone preview because it uses a local relative path. You can optionally select your avatar image below to preview how it looks inside the circle badge.
+      </p>
+
+      <div class="flex items-center gap-2 shrink-0 w-full sm:w-auto">
+        <!-- Hidden file input -->
+        <input
+          id="avatarInput"
+          type="file"
+          accept="image/*"
+          class="sr-only"
+          aria-label="Upload local avatar image for preview"
+        />
+        <label
+          for="avatarInput"
+          class="cursor-pointer inline-flex items-center justify-center gap-2 rounded-lg bg-zinc-100 px-4 py-2.5 text-xs sm:text-sm font-medium text-zinc-950 transition hover:bg-white active:scale-[0.98] w-full sm:w-auto"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          Upload Avatar
+        </label>
+
+        <button
+          id="resetBtn"
+          type="button"
+          class="hidden rounded-lg border border-zinc-700 bg-zinc-800/80 px-3 py-2.5 text-xs sm:text-sm font-medium text-zinc-300 transition hover:bg-zinc-700 hover:text-white"
+        >
+          Reset
+        </button>
+      </div>
+    </div>
+
+    <!-- Subtle Status Message -->
+    <p id="statusMsg" class="text-xs text-zinc-500 h-4 text-center" aria-live="polite"></p>
+  </main>
 
   <script>
-    const upload = document.getElementById('upload');
-    const avatarImg = document.getElementById('avatarImg');
-    const downloadBtn = document.getElementById('downloadBtn');
-    const svg = document.getElementById('banner');
+    (function () {
+      const avatarInput = document.getElementById('avatarInput');
+      const resetBtn = document.getElementById('resetBtn');
+      const statusMsg = document.getElementById('statusMsg');
+      const svgImage = document.querySelector('#bannerContainer svg image');
+      const originalHref = '../avatar.png.jpeg';
+      let currentObjectUrl = null;
 
-    upload.addEventListener('change', (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      const reader = new FileReader();
-      reader.onload = () => avatarImg.setAttribute('href', reader.result);
-      reader.readAsDataURL(file);
-    });
+      // Handle local avatar file selection to preview inside the SVG circle clipPath
+      avatarInput.addEventListener('change', function (event) {
+        try {
+          const file = event.target.files && event.target.files[0];
+          if (!file) return;
 
-    downloadBtn.addEventListener('click', () => {
-      const blob = new Blob([svg.outerHTML], { type: 'image/svg+xml;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'aditya-raj-banner.svg';
-      a.click();
-      URL.revokeObjectURL(url);
-    });
+          if (!file.type.startsWith('image/')) {
+            statusMsg.textContent = 'Please select a valid image file (PNG, JPG, WebP, etc.).';
+            return;
+          }
+
+          if (currentObjectUrl) {
+            URL.revokeObjectURL(currentObjectUrl);
+          }
+
+          currentObjectUrl = URL.createObjectURL(file);
+          if (svgImage) {
+            svgImage.setAttribute('href', currentObjectUrl);
+          }
+
+          resetBtn.classList.remove('hidden');
+          statusMsg.textContent = 'Previewing local image: ' + file.name;
+        } catch (err) {
+          statusMsg.textContent = 'Could not load the selected image.';
+        }
+      });
+
+      // Reset back to the original relative path
+      resetBtn.addEventListener('click', function () {
+        if (currentObjectUrl) {
+          URL.revokeObjectURL(currentObjectUrl);
+          currentObjectUrl = null;
+        }
+        if (svgImage) {
+          svgImage.setAttribute('href', originalHref);
+        }
+        avatarInput.value = '';
+        resetBtn.classList.add('hidden');
+        statusMsg.textContent = 'Reset to original ../avatar.png.jpeg path.';
+      });
+    })();
   </script>
 </body>
 </html>
