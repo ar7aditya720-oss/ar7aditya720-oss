@@ -12,6 +12,9 @@
     <pattern id="red-dots" width="10" height="10" patternUnits="userSpaceOnUse">
       <circle cx="3" cy="3" r="1.5" fill="#111111" opacity=".25"/>
     </pattern>
+    <clipPath id="portrait">
+      <circle cx="110" cy="123" r="56"/>
+    </clipPath>
   </defs>
   <rect x="8" y="8" width="844" height="224" rx="8" fill="#111111"/>
   <rect x="3" y="3" width="844" height="224" rx="8" fill="url(#paper)" stroke="#111111" stroke-width="4"/>
@@ -21,9 +24,7 @@
   <circle cx="114" cy="128" r="69" fill="#111111"/>
   <circle cx="110" cy="123" r="66" fill="#00D4FF" stroke="#111111" stroke-width="4"/>
   <circle cx="110" cy="123" r="56" fill="url(#dots)" stroke="#111111" stroke-width="2"/>
-  <path d="M75 152c7-22 21-32 37-32s30 10 37 32" fill="#2563EB" stroke="#111111" stroke-width="4"/>
-  <circle cx="112" cy="99" r="21" fill="#FFF9E6" stroke="#111111" stroke-width="4"/>
-  <text x="111" y="183" text-anchor="middle" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="23" font-weight="900" fill="#111111">AR</text>
+  <image href="../avatar.png.jpeg" x="54" y="67" width="112" height="112" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)"/>
   <text x="222" y="92" font-family="'Bangers', Impact, 'Comic Sans MS', 'Arial Black', sans-serif" font-size="47" font-weight="900" letter-spacing="1" fill="#111111">ADITYA RAJ</text>
   <path d="M219 108l350-9-9 52-345 11z" fill="#FF3B30" stroke="#111111" stroke-width="4"/>
   <path d="M219 108l350-9-9 52-345 11z" fill="url(#red-dots)"/>
