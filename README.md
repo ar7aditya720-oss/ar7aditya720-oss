@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-comic.svg" alt="Aditya Raj — full-stack and AI developer from Ranchi, India" width="860">
+  <img src="home-comic.svg" alt="Aditya Raj — full-stack and AI developer from Ranchi, India" width="100%">
 </p>
 
 <p align="center">
