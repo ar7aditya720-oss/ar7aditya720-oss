@@ -28,19 +28,19 @@
     <rect x="255" y="139" width="535" height="18" rx="3"/>
   </g>
   <g stroke="#111111" stroke-width="2">
-    <rect x="258" y="67" width="486" height="12" fill="#FF3B30"/>
-    <rect x="258" y="67" width="486" height="12" fill="url(#dots)" stroke="none"/>
-    <rect x="258" y="92" width="450" height="12" fill="#00D4FF"/>
-    <rect x="258" y="92" width="450" height="12" fill="url(#dots)" stroke="none"/>
-    <rect x="258" y="117" width="424" height="12" fill="#FFD60A"/>
-    <rect x="258" y="117" width="424" height="12" fill="url(#dots)" stroke="none"/>
-    <rect x="258" y="142" width="397" height="12" fill="#2563EB"/>
-    <rect x="258" y="142" width="397" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="67" width="350" height="12" fill="#FF3B30"/>
+    <rect x="258" y="67" width="350" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="92" width="290" height="12" fill="#00D4FF"/>
+    <rect x="258" y="92" width="290" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="117" width="190" height="12" fill="#FFD60A"/>
+    <rect x="258" y="117" width="190" height="12" fill="url(#dots)" stroke="none"/>
+    <rect x="258" y="142" width="250" height="12" fill="#2563EB"/>
+    <rect x="258" y="142" width="250" height="12" fill="url(#dots)" stroke="none"/>
   </g>
   <g font-family="Impact, 'Arial Black', sans-serif" font-size="15" font-weight="900" text-anchor="end" fill="#111111">
-    <text x="829" y="80">92%</text>
-    <text x="829" y="105">85%</text>
-    <text x="829" y="130">80%</text>
-    <text x="829" y="155">75%</text>
+    <text x="829" y="80">75%</text>
+    <text x="829" y="105">65%</text>
+    <text x="829" y="130">40%</text>
+    <text x="829" y="155">50%</text>
   </g>
 </svg>
